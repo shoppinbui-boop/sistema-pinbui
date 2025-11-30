@@ -1,0 +1,10 @@
+# Ignorar la burbuja virtual (pesada e innecesaria en la nube)
+venv/
+.venv/
+__pycache__/
+
+# Ignorar base de datos local (En la nube crearemos una nueva limpia)
+*.sqlite3
+
+# Ignorar archivos de sistema
+.DS_Store
